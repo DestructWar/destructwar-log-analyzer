@@ -1,0 +1,26 @@
+// Interface icons used by this tool, drawn for the DestructWar design system. Generated file.
+/** @type {Record<string, string>} */
+export const ICONS = {
+  'braces': '<path d="M8.5 3H8a3.5 3.5 0 0 0-3.5 3.5V9A3 3 0 0 1 2 12a3 3 0 0 1 2.5 3v2.5A3.5 3.5 0 0 0 8 21h.5M15.5 3h.5a3.5 3.5 0 0 1 3.5 3.5V9a3 3 0 0 0 2.5 3 3 3 0 0 0-2.5 3v2.5A3.5 3.5 0 0 1 16 21h-.5"/>',
+  'chart-bar': '<path d="M3 3v14a4 4 0 0 0 4 4h14M8.5 16.5v-4M13 16.5v-9M17.5 16.5V10"/>',
+  'check-circle': '<circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.3l2.9 2.9 5.5-6"/>',
+  'chevron-down': '<path d="M5 8.5l6.3 6.3a1 1 0 0 0 1.4 0L19 8.5"/>',
+  'chevron-up': '<path d="M5 15.5l6.3-6.3a1 1 0 0 1 1.4 0L19 15.5"/>',
+  'close': '<path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/>',
+  'close-circle': '<circle cx="12" cy="12" r="9.5"/><path d="M9 9l6 6M15 9l-6 6"/>',
+  'code': '<path d="M8 6.5L3 11.3a1 1 0 0 0 0 1.4l5 4.8M16 6.5l5 4.8a1 1 0 0 1 0 1.4l-5 4.8M13.7 4l-3.4 16"/>',
+  'copy': '<rect x="8" y="8" width="13.5" height="13.5" rx="3.8"/><path d="M16 4.5A2.8 2.8 0 0 0 13.3 2.5H6.3a3.8 3.8 0 0 0-3.8 3.8v7A2.8 2.8 0 0 0 4.5 16"/>',
+  'download': '<path d="M12 3v12.5M7 10.8l5 5 5-5M3 16.5V18a3.5 3.5 0 0 0 3.5 3.5h11A3.5 3.5 0 0 0 21 18v-1.5"/>',
+  'error': '<path d="M8.7 2.5h6.6a2.5 2.5 0 0 1 1.7.7l3.8 3.8a2.5 2.5 0 0 1 .7 1.7v6.6a2.5 2.5 0 0 1-.7 1.7L17 20.8a2.5 2.5 0 0 1-1.7.7H8.7a2.5 2.5 0 0 1-1.7-.7L3.2 17a2.5 2.5 0 0 1-.7-1.7V8.7A2.5 2.5 0 0 1 3.2 7L7 3.2a2.5 2.5 0 0 1 1.7-.7z"/><path d="M12 7.3v5.5"/><circle cx="12" cy="16.4" r="1.15" fill="currentColor" stroke="none"/>',
+  'file': '<path d="M13.5 2.5H8a4 4 0 0 0-4 4v11a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V9z"/><path d="M13.5 2.5v4A2.5 2.5 0 0 0 16 9h4"/>',
+  'filter': '<path d="M4.3 3.5h15.4a1.5 1.5 0 0 1 1.1 2.5L15 12.5V18a1.5 1.5 0 0 1-.7 1.3l-3 1.9a1.5 1.5 0 0 1-2.3-1.3v-7.4L3.2 6a1.5 1.5 0 0 1 1.1-2.5z"/>',
+  'folder-open': '<path d="M2.5 16.5V7A3.5 3.5 0 0 1 6 3.5h2.6a3 3 0 0 1 2.1.9l1 1a3 3 0 0 0 2.1.9H16a3.5 3.5 0 0 1 3.5 3.5M5.8 11.7a2.5 2.5 0 0 1 2.4-1.9h11.5a2 2 0 0 1 1.9 2.5l-1.4 5.6a3.5 3.5 0 0 1-3.4 2.6H5.5a3 3 0 0 1-2.9-3.7z"/>',
+  'info': '<circle cx="12" cy="12" r="9.5"/><path d="M12 11.5v5"/><circle cx="12" cy="7.7" r="1.25" fill="currentColor" stroke="none"/>',
+  'json': '<path d="M7.5 4H7a3 3 0 0 0-3 3v2.5A2.5 2.5 0 0 1 2 12a2.5 2.5 0 0 1 2 2.5V17a3 3 0 0 0 3 3h.5M16.5 4h.5a3 3 0 0 1 3 3v2.5a2.5 2.5 0 0 0 2 2.5 2.5 2.5 0 0 0-2 2.5V17a3 3 0 0 1-3 3h-.5"/><circle cx="8.3" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="15.7" cy="12" r="1.15" fill="currentColor" stroke="none"/>',
+  'log': '<rect x="3.5" y="2.5" width="17" height="19" rx="4"/><circle cx="7.8" cy="7.5" r="1.15" fill="currentColor" stroke="none"/><circle cx="7.8" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="7.8" cy="16.5" r="1.15" fill="currentColor" stroke="none"/><path d="M11.5 7.5H16M11.5 12H16M11.5 16.5h2.5"/>',
+  'refresh': '<path d="M21 3.5V9h-5.5M20.3 9A9 9 0 1 0 21 12.8"/>',
+  'regex': '<path d="M15 3v10M10.7 5.5l8.6 5M19.3 5.5l-8.6 5"/><rect x="4" y="16" width="4.5" height="4.5" rx="1.4"/>',
+  'search': '<circle cx="10.8" cy="10.8" r="8.3"/><path d="M16.8 16.8l4.7 4.7"/>',
+  'table': '<rect x="2.5" y="2.5" width="19" height="19" rx="5"/><path d="M2.5 8.5h19M2.5 15h19M9 8.5v13"/>',
+  'warning': '<path d="M9.6 4.4a2.8 2.8 0 0 1 4.8 0l7 12.1a2.8 2.8 0 0 1-2.4 4.2H5a2.8 2.8 0 0 1-2.4-4.2zM12 9v4.5"/><circle cx="12" cy="17" r="1.2" fill="currentColor" stroke="none"/>',
+};

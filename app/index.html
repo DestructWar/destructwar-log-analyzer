@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DestructWar Log Analyzer</title>
+<meta name="description" content="Read large logs locally: levels, timeline, patterns, search and reports.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="ds/ds.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar">
+  <h1 class="brand"><i data-icon="log"></i><div>Log Analyzer <span>DestructWar</span></div></h1><p class="muted small truncate" id="name"></p>
+  <div class="end"><button class="btn" id="export" hidden><i data-icon="download"></i>Export</button><button class="btn" id="open"><i data-icon="folder-open"></i>Open log</button><input type="file" id="file" hidden></div>
+</header>
+<section class="start" id="start"><div class="drop" id="drop"><i data-icon="log" class="xl"></i><h2>Drop a log file here</h2><p class="muted">Levels, timestamps and repeated messages are recognized automatically in application, JSON, syslog and web server logs. The file stays on this device.</p><div class="row"><button class="btn primary" id="open-2">Choose a file</button><button class="btn" id="sample">Try a sample log</button></div><div class="meter" id="loading" hidden><i></i></div></div></section>
+<main id="main" hidden>
+  <section class="time"><div class="levels" id="levels" role="group" aria-label="Levels"></div><div id="chart"></div><p class="small muted" id="range"></p></section>
+  <section class="lines">
+    <div class="tools"><label class="search grow"><span class="sr">Search lines</span><i data-icon="search"></i><input id="q" class="input" type="search" placeholder="Search lines" autocomplete="off" spellcheck="false"></label><button class="btn" id="regex" aria-pressed="false" data-tip="Use a regular expression"><i data-icon="regex"></i>Regex</button><button class="btn" id="case" aria-pressed="false" data-tip="Match upper and lower case">Aa</button><button class="btn square" id="prev" data-tip="Previous error" aria-label="Previous error"><i data-icon="chevron-up"></i></button><button class="btn square" id="next" data-tip="Next error" aria-label="Next error"><i data-icon="chevron-down"></i></button></div>
+    <div class="log mono" id="log" tabindex="0" aria-label="Log lines"></div><div class="empty" id="none" hidden><h2>No line matches</h2><p>Remove a filter or widen the time range.</p></div>
+    <footer class="foot small muted" id="foot" role="status"></footer>
+  </section>
+  <aside class="patterns"><header><h2>Repeated problems</h2><p class="small muted">Warnings and errors grouped by message. Select one to find its lines.</p></header><ol id="patterns"></ol></aside>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

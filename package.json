@@ -1,0 +1,39 @@
+{
+  "name": "destructwar-log-analyzer",
+  "version": "1.0.0",
+  "description": "Open large log files locally: level detection, timeline, message patterns, search, filters and report export.",
+  "license": "MIT",
+  "author": "DestructWar",
+  "type": "module",
+  "private": true,
+  "homepage": "https://destructwar.github.io/destructwar-log-analyzer/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DestructWar/destructwar-log-analyzer.git"
+  },
+  "bugs": "https://github.com/DestructWar/destructwar-log-analyzer/issues",
+  "keywords": [
+    "log-analyzer",
+    "log-viewer",
+    "logs",
+    "log-parser",
+    "debugging",
+    "developer-tools",
+    "privacy",
+    "offline",
+    "javascript"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p .",
+    "screenshots": "node scripts/screenshots.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^7.1.2"
+  }
+}
